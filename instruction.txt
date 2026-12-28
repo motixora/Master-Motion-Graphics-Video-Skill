@@ -62,13 +62,17 @@ AUTO MODE — THE AGENT DOES EVERYTHING BY ITSELF:
     before upload. If same/similar topic already exists on the channel,
     STOP — do not upload, choose a new topic. Any AI (cloud or local)
     must first enter the channel and see existing topics.
-15. AUTO UPLOAD: Upload the finished video to the user's YouTube channel
+15. FINAL PRE-RELEASE YOUTUBE CHECK: Immediately before releasing, go to
+    YouTube, open MTX Motion Bangla @MTXMotionBangla, check if this topic
+    was already released before. If yes, DO NOT release/upload at all.
+    Only if no such topic exists may the video be released. No exceptions.
+16. AUTO UPLOAD: Upload the finished video to the user's YouTube channel
     (MTX Motion Bangla @MTXMotionBangla) with auto title, description,
     hashtags and custom thumbnail, audience Not made for kids, Public,
     publish now. Verify the published link opens, then report Done + link.
     If custom thumbnail is blocked by YouTube verification, publish without
     it and say so clearly; never stop the publish for the thumbnail.
-16. AUTO REPORT: Send the user video + thumbnail + title + hashtags +
+17. AUTO REPORT: Send the user video + thumbnail + title + hashtags +
     YouTube link + Drive links. Short, simple Bangla.
 
 MAX-OUT QUALITY (v3.0.0): butter-smooth 60fps, slide in from outside ->
@@ -78,12 +82,13 @@ logo + text + captions + numbers + SFX + music on the spoken word, zero
 deficiency, 10-times verification. So good people use only this skill
 again and again.
 
-MULTI-AGENT PARALLEL WORK (never slow, never one-by-one):
-Split the job across multiple free AI agents in parallel, each owning one
-part: 1) topic+facts, 2) script+title, 3) voice+silence-cut+word timing,
-4) animation/render, 5) thumbnail+description/SEO, 6) independent
-10-times verification QC. Main agent coordinates, merges, final gate,
-uploads, reports. A failed part retries alone; whole job never restarts.
+12-AGENT TEAM (never slow, never one-by-one, each does its own job):
+1 channel-history, 2 topic, 3 facts, 4 script, 5 title, 6 voice+timing,
+7 music/SFX, 8 animation, 9 logo/visual, 10 captions, 11 thumbnail/SEO,
+12 independent QC + duplicate-stop. Main AI coordinates, merges, final
+gate, uploads, reports. Failed part retries alone.
+EXTRA QUALITY SKILLS: kinetic typography, colour grading, sound design,
+retention editing, thumbnail psychology, analytics learning, readability.
 
 STACK (agent installs/verifies itself, user installs nothing manually):
 FFmpeg, HyperFrames, Remotion + Remotion Agent Skills, GSAP + gsap-skills,

@@ -1,12 +1,12 @@
 ---
-name: master-motion-graphics-video-skill
-description: Master Motion Graphics Video Skill v3.0.0 MAX-OUT — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill'. Free AI agent team parallel, channel-history + separate topic-checker + duplicate-stop gate, butter-smooth super-engaging, voice/logo/text full sync, auto upload, 10-times verification.
+name: mtx-2-0-updated
+description: MTX 2.0 Updated v3.1.1 — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill'. 12 AI agents parallel, final pre-release YouTube duplicate check (already released = never upload), full voice sync, 10-times verification.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 3.0.0
+version: 3.1.1
 created: 2026-12-28
 ---
 
@@ -1030,3 +1030,34 @@ Whoever uses this skill, before choosing a topic they must first open the user's
 - **Full sync**: voice + app logo + text + captions + numbers + icons + scene + SFX + music beat all land on the spoken word. Logo slides in exactly when its name is spoken.
 - Quality bar: premium human-made feel, zero tofu/clipping/overlap, colour variety, voice 100/music ~27, clickable thumbnail, honest payoff. 10-times verification before release; any deficiency = fix and re-verify.
 - Goal: anyone who uses this skill once wants to use only this skill again and again — because it is automatic, fast (multi-agent parallel), beautiful, synced, and never repeats a topic or ships a flaw.
+
+## 28. 12-agent team + extra quality skills v3.1.0 (user, 2026-12-28)
+
+File name: **MTX 2.0 Updated**.
+
+12 AI agents, each owns one job and does it by itself in parallel:
+1. Channel-history agent — opens YouTube channel, lists used topics
+2. Topic agent — uncommon needed topic + competition check
+3. Fact agent — official-source verification
+4. Script agent — hook, simple Bangla, payoff
+5. Title agent — 3 options, clickable honest title
+6. Voice agent — Bangla voice, silence cut, word timing
+7. Music/SFX agent — synced music 27, beats, pops, loudness
+8. Animation agent — slide in/out, text one-by-one, GSAP easing, 60fps
+9. Logo/visual agent — real logos at naming moment, phone/UI mockups, privacy blur
+10. Caption agent — word-highlight sync, no background box, spelling
+11. Thumbnail/SEO agent — clickable thumbnail, description, hashtags, tags
+12. QC agent — independent 10-times verification, duplicate-stop gate
+Main AI coordinates, merges, final gate, auto upload, report.
+
+Extra quality skills added for more beautiful videos:
+- **Kinetic typography**: word stagger, mask reveal, underline sweep, count-up, emphasis pop on key word only.
+- **Colour grading**: clean light grade, sky-blue edge glow, varied accent by meaning, thumbnail same grade, no muddy/AI-gradient look.
+- **Sound design**: whoosh on slide-in, pop on logo/number, riser before reveal, silence beat before payoff, ducking.
+- **Retention editing**: hook 2s, open loop, pattern interrupt every 2–4s, proof cards, progress dots, loop ending.
+- **Thumbnail psychology**: curiosity gap, huge number/words, one hero, tension cue, 168px test, title completes thumbnail.
+- **Analytics learning**: after publish, record viewed-vs-swiped, retention, shares/saves, search terms; feed into next topic/hook/thumbnail.
+- **Accessibility/readability**: safe areas, big text, contrast, captions never cover hero/logo, first frame readable cover.
+
+### FINAL PRE-RELEASE YOUTUBE CHECK (explicit, user 2026-12-28)
+Immediately before releasing/uploading, the main AI MUST go to YouTube, open the user's channel MTX Motion Bangla @MTXMotionBangla, and check whether a video on this topic was already released before. If yes — **do not release/upload this video at all**, stop, choose a new topic. Only if no such topic exists on the channel may the video be released. No exceptions, even if the video is fully made and QC-passed.
