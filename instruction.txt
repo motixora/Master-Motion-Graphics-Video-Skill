@@ -9,7 +9,9 @@ Everything below then happens AUTOMATICALLY. Do not ask the user to explain
 anything in chat. Do not wait for step-by-step orders.
 
 AUTO MODE — THE AGENT DOES EVERYTHING BY ITSELF:
-1. AUTO TOPIC: Research and choose an uncommon, genuinely needed Bangla topic
+1. AUTO TOPIC: FIRST open the user's YouTube channel MTX Motion Bangla
+   @MTXMotionBangla, look at existing videos/topics, and NEVER make the
+   same/similar topic again. Then research and choose an uncommon, genuinely needed Bangla topic
    people search for but few/no good videos exist. Check YouTube first.
    Never repeat a topic. Never fact/trivia/myth/entertainment filler.
 2. AUTO FACTS: Verify facts from reliable/official sources. Invent nothing.
@@ -55,14 +57,26 @@ AUTO MODE — THE AGENT DOES EVERYTHING BY ITSELF:
     thumbnail -> thumbnails, topic -> Topics, title -> Titles,
     script -> Scripts, description/hashtags -> Descriptions, SEO -> SEO,
     logos -> logo. Verify each file is visible in its folder.
-14. AUTO UPLOAD: Upload the finished video to the user's YouTube channel
+14. DUPLICATE STOP GATE: A separate topic-checker agent verifies the topic
+    against channel history + competition; the main AI re-checks YouTube
+    before upload. If same/similar topic already exists on the channel,
+    STOP — do not upload, choose a new topic. Any AI (cloud or local)
+    must first enter the channel and see existing topics.
+15. AUTO UPLOAD: Upload the finished video to the user's YouTube channel
     (MTX Motion Bangla @MTXMotionBangla) with auto title, description,
     hashtags and custom thumbnail, audience Not made for kids, Public,
     publish now. Verify the published link opens, then report Done + link.
     If custom thumbnail is blocked by YouTube verification, publish without
     it and say so clearly; never stop the publish for the thumbnail.
-15. AUTO REPORT: Send the user video + thumbnail + title + hashtags +
+16. AUTO REPORT: Send the user video + thumbnail + title + hashtags +
     YouTube link + Drive links. Short, simple Bangla.
+
+MAX-OUT QUALITY (v3.0.0): butter-smooth 60fps, slide in from outside ->
+settle -> slide out opposite, super engaging (hook, open loops, proof
+cards, progress, count-ups, pattern interrupts), FULL SYNC of voice + app
+logo + text + captions + numbers + SFX + music on the spoken word, zero
+deficiency, 10-times verification. So good people use only this skill
+again and again.
 
 MULTI-AGENT PARALLEL WORK (never slow, never one-by-one):
 Split the job across multiple free AI agents in parallel, each owning one

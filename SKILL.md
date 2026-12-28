@@ -1,12 +1,12 @@
 ---
 name: master-motion-graphics-video-skill
-description: Master Motion Graphics Video Skill v2.3.0 — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill', multi-agent parallel work. Text/logo slide in-out synced with voice, auto title/description/thumbnail/SEO/upload, 10-times verification gate.
+description: Master Motion Graphics Video Skill v3.0.0 MAX-OUT — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill'. Free AI agent team parallel, channel-history + separate topic-checker + duplicate-stop gate, butter-smooth super-engaging, voice/logo/text full sync, auto upload, 10-times verification.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 2.3.0
+version: 3.0.0
 created: 2026-12-28
 ---
 
@@ -1007,3 +1007,26 @@ Work must not be slow. Split every video job across multiple free AI agents work
 - Agent 5 — Thumbnail + description/hashtags/SEO
 - Agent 6 — 10-times verification QC (independent checker, not the maker)
 Main agent coordinates, merges, does final 10-times gate, uploads and reports. Independent parts run at the same time, never one-by-one waiting. If a part fails, only that agent retries — the whole job never restarts.
+
+## 25. Connected free AI agent team (user, 2026-12-28)
+
+These free AI services are already connected and form the agent team; no new connection needed from the user: Muse subagents (parallel topic/script/animation/thumbnail/QC), Gemini (research/script/image understanding), Groq (fast text), OpenRouter (free models), Mistral (coding), Tavily (web research/topic check), Cartesia (Bangla voice), Piper (free offline Bangla voice), Faster-Whisper (word-sync), Replicate (image/thumbnail help), AssemblyAI (voice-to-text/timing). Main agent assigns each job part to the best agent automatically.
+
+## 26. Channel history check — never repeat a topic (user, 2026-12-28)
+
+Whoever uses this skill, before choosing a topic they must first open the user's YouTube channel **MTX Motion Bangla @MTXMotionBangla** (https://www.youtube.com/@MTXMotionBangla), look at the existing videos and their topics, and **never make the same/similar topic again**. Topic choice = channel history check + YouTube competition check + uncommon needed topic. Keep a used-topic list in the Topics folder and check against it every time.
+
+## 27. MAX-OUT update v3.0.0 (user, 2026-12-28)
+
+### Topic verification by separate agents + duplicate stop
+- ANY AI using this skill (cloud or local, any agent) must FIRST enter the user's YouTube channel MTX Motion Bangla @MTXMotionBangla and see which topics already exist.
+- A **separate topic-checker agent** independently verifies the chosen topic against: channel history, used-topic list, YouTube competition, search demand, factual reliability.
+- The **main AI** re-checks on YouTube before upload: if a video on the same/similar topic already exists on the channel, **STOP — that video must not be uploaded**; choose a new topic and restart.
+- No duplicate topic ever reaches upload. This gate is as strict as the 10-times verification gate.
+
+### Smoother, super engaging, no deficiency
+- Butter-smooth 60fps motion everywhere: slide in from outside → settle → slide out opposite, GSAP easing, anticipation/settle, follow-through, no jitter, no abrupt frame change, new visual beat every 2–4 seconds.
+- Super engaging: 2-second hook, open loops, proof cards, progress dots, count-ups, before/after, pattern interrupts, save/share payoff, loop ending.
+- **Full sync**: voice + app logo + text + captions + numbers + icons + scene + SFX + music beat all land on the spoken word. Logo slides in exactly when its name is spoken.
+- Quality bar: premium human-made feel, zero tofu/clipping/overlap, colour variety, voice 100/music ~27, clickable thumbnail, honest payoff. 10-times verification before release; any deficiency = fix and re-verify.
+- Goal: anyone who uses this skill once wants to use only this skill again and again — because it is automatic, fast (multi-agent parallel), beautiful, synced, and never repeats a topic or ships a flaw.
