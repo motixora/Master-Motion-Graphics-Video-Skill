@@ -97,6 +97,7 @@ anything else is needed, update MTX 2.0 Updated yourself (Drive+GitHub).
 12 independent QC + duplicate-stop. Main AI coordinates, merges, final
 gate, uploads, reports. Failed part retries alone.
 REFERENCE LAYOUT: headline top, ONE huge hero centre (logo/phone/number 35-50% height, alert badge), captions bottom word-highlight, faint dot texture on light stage, realistic phone UI rows highlight one by one, big number count with colour shift, tight ~30-60s pacing, channel/skill end cards when allowed. Exceed reference quality every time.
+EDITOR SYSTEM v4: beat map first, alternate Light Paper / Dark Glass scenes, word-cue triggers start 1 frame before spoken word, springs by importance, ghost placeholders, counters land on spoken number, balance frame like poster, contact-sheet stills before render + 12-frame sheet after, title-card moments, option tiles, screenshot+side checklist, pattern interrupt.
 EXTRA QUALITY SKILLS: kinetic typography, colour grading, sound design,
 retention editing, thumbnail psychology, analytics learning, readability.
 

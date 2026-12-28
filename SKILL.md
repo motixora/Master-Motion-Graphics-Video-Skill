@@ -1,12 +1,12 @@
 ---
 name: mtx-2-0-updated
-description: MTX 2.0 Updated v3.4.0 — Bangla motion-graphics videos, fully automatic 'use this skill'. 12 agents auto-connect parallel, reference-grade layout (huge hero, headline top, captions bottom), self-improvement loop, never repeat topic, full voice sync.
+description: MTX 2.0 updated v4.0.0 — MTX Motion Graphics Video 2.0 Updated. Bangla motion-graphics videos fully automatic 'use this skill': 12 agents auto-connect, editor system (beat map, dark glass/paper alternate, word cues, ghost rows, counters), reference-grade layout, never repeat topic, 10-times verification + self-improvement loop.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 3.4.0
+version: 4.0.0
 created: 2026-12-28
 ---
 
@@ -1085,3 +1085,23 @@ Studied a user-supplied Gemini-made 30s 1080x1920 reference (technique only, nev
 - **End sequence:** channel card (logo + name + subscribe) then skill CTA card, then clean end mark. Keep only when user/channel context allows.
 - **Audio:** about -15 LUFS integrated, voice forward; match/exceed with voice 100 + music ~27 ducked, -14 LUFS.
 Goal: every new video must look at least this clean, then better — bigger hero, smoother 60fps travel, fuller voice sync.
+
+## 32. Motion Graphics Editor merge + reference deep analysis v4.0.0 (2026-12-28)
+
+File name: **MTX 2.0 updated** (MTX Motion Graphics Video 2.0 Updated).
+Sources studied: user-supplied `motion-graphics-editor` skill zip (SKILL.md, style-guide, scene-patterns, kit, 20 reference images, Remotion template, timing scripts) + YouTube reference https://youtu.be/9yvZ8XPdEcM (Flashback Mod Minecraft Android, RKMC_GAMERZ, 502s, Hindi; technique only, never copy footage/text/music).
+
+### From Motion Graphics Editor skill (merged, adapted to Bangla sky-blue identity)
+- **Two surfaces, alternate for retention:** Light Paper stage (sky-blue+white, faint grid/dot, white cards, ink text) ↔ Dark Glass accent scene (deep indigo card, glowing sky-blue border, purple/cyan light leaks, white text). Never mix both in one object; alternate every 1–2 beats.
+- **Beat map before code:** time, spoken line, surface, ONE visual object per beat. New visual beat every 2–4s.
+- **Word cue system:** every animation triggers on spoken word index, start 1 frame BEFORE the word, never after. Cue-check script verifies every cue word exists in words.json before render.
+- **Springs by importance:** pop scale spring (lower damping = more bounce = more important), blur-rise words, cards slide ~70px back-ease 0.36s, exits 0.18–0.22s fade+blur, nothing lingers after its sentence.
+- **Never spoil punchline:** counters hidden until moving, count UP TO the spoken number landing exactly on the word; dashed ghost placeholders for unreleased list rows; punchline label gated to cue.
+- **Balance every frame like a poster:** pair side cards, ghost/mystery card while waiting for second phrase, three items = triangle. One accent per card. Short 1–3 word labels, never paragraph captions in cards.
+- **They-say→you-show metaphors:** persona tiles, duration ring, calendar dots, payment toast, numbered steps with dotted connectors, search bar typing, toggle flip, profile Follow→Following, roadmap rail + detail card, checklist ghost rows, comment-keyword CTA bar typing + send.
+- **Type:** bold sans labels/numbers, ONE emphasised word bigger/accent (Bangla: sky-blue/red accent word, underline sweep), eyebrow micro-label letterspaced above title.
+- **Contact-sheet stills before render:** shoot stills at beat times, inspect balance/spoilers/overflow, fix, re-shoot; after render pull 12-frame sheet from finished MP4 and inspect. Render bt709 yuv420p crf17, faststart, ffprobe + sync proof.
+
+### From YouTube reference (deep analysis, technique only)
+- Gameplay/live background with kinetic captions bottom-centre, current word highlighted accent, small pill labels top (STATUS, version), big condensed title cards centre ("MAIN TOPIC", version tiles V1/V2/V3), mystery cube/question hero, counter cards (views), settings screenshot in rounded frame with side checklist, meme time-card pattern interrupt, punch zooms on joke/emphasis, subscribed pill pop, end card with comment CTA.
+- Adapted: live/real background optional behind glass cards; title-card moments for topic/section; version/option tiles pop one by one; screenshot-in-frame + side checklist for steps; pattern-interrupt card mid-video; caption highlight always on spoken word.
