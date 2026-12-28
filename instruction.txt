@@ -86,6 +86,12 @@ deficiency, 10-times verification. So good people use only this skill
 again and again.
 
 12-AGENT TEAM (never slow, never one-by-one, each does its own job):
+Agents CONNECT AUTOMATICALLY by themselves; only ask user permission to
+connect (approval tap/code). No manual setup.
+SELF-IMPROVEMENT LOOP: make video -> 10-times verification -> find where
+the deficiency is -> update skill/rules/render yourself -> remake/fix ->
+verify again. Repeat until fully properly made, no deficiency. Whenever
+anything else is needed, update MTX 2.0 Updated yourself (Drive+GitHub).
 1 channel-history, 2 topic, 3 facts, 4 script, 5 title, 6 voice+timing,
 7 music/SFX, 8 animation, 9 logo/visual, 10 captions, 11 thumbnail/SEO,
 12 independent QC + duplicate-stop. Main AI coordinates, merges, final
