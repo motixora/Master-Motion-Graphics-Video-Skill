@@ -1,12 +1,12 @@
 ---
 name: mtx-2-0-updated
-description: MTX 2.0 Updated v3.3.0 — Bangla motion-graphics videos, fully automatic 'use this skill'. 12 agents auto-connect (only permission asked) parallel, self-improvement loop until no deficiency, never repeat topic, full voice sync, 10-times verification.
+description: MTX 2.0 Updated v3.4.0 — Bangla motion-graphics videos, fully automatic 'use this skill'. 12 agents auto-connect parallel, reference-grade layout (huge hero, headline top, captions bottom), self-improvement loop, never repeat topic, full voice sync.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 3.3.0
+version: 3.4.0
 created: 2026-12-28
 ---
 
@@ -1072,3 +1072,16 @@ Immediately before releasing/uploading, the main AI MUST go to YouTube, open the
 - The 12 agents **connect automatically** by themselves; the only thing asked from the user is **permission to connect** (approval tap/code). No manual setup, no choosing agents.
 - **Self-update rule:** whenever anything else is needed to make videos better, the main AI updates this MTX 2.0 Updated skill/instruction itself (Drive + GitHub), without waiting to be told each time.
 - **Self-improvement loop:** make video → 10-times verification → find exactly where the deficiency/problem is → update the skill/rules/render yourself → remake/fix → verify again. Repeat this loop until the video is fully, properly made with no deficiency. Never release a deficient video; never stop at "good enough" while a known flaw remains.
+
+## 31. Reference-study upgrade v3.4.0 (user-supplied Gemini video, 2026-12-28)
+
+Studied a user-supplied Gemini-made 30s 1080x1920 reference (technique only, never copy assets/text). It used an earlier version of this skill and still looked beautiful — learn and exceed it:
+- **Layout that works:** headline at top (dark, one red/accent word), ONE huge hero in centre (real app logo / phone / big number), captions near bottom (~82-88% height) word-highlight in accent, small progress dots top. Nothing else competing.
+- **Light dot-grid texture** over the light stage gives depth without clutter (keep sky-blue+white identity, add faint dots).
+- **Hero scale:** logo/number/phone fills 35-50% of frame height; alert badge / red X / check badge overlaps hero corner for tension.
+- **Realistic phone mockup:** real chat/settings UI inside bezel, rows highlight one by one in accent, final action button (e.g. red Log out) pops last.
+- **Big number drama:** percentage/number counts with colour shift (green→amber→red) synced to voice; label under number.
+- **Tight pacing:** ~30s, one idea per scene, scene changes on spoken beat, no dead air; hook scene = logo + danger headline in first frame.
+- **End sequence:** channel card (logo + name + subscribe) then skill CTA card, then clean end mark. Keep only when user/channel context allows.
+- **Audio:** about -15 LUFS integrated, voice forward; match/exceed with voice 100 + music ~27 ducked, -14 LUFS.
+Goal: every new video must look at least this clean, then better — bigger hero, smoother 60fps travel, fuller voice sync.

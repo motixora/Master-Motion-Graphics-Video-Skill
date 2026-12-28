@@ -96,6 +96,7 @@ anything else is needed, update MTX 2.0 Updated yourself (Drive+GitHub).
 7 music/SFX, 8 animation, 9 logo/visual, 10 captions, 11 thumbnail/SEO,
 12 independent QC + duplicate-stop. Main AI coordinates, merges, final
 gate, uploads, reports. Failed part retries alone.
+REFERENCE LAYOUT: headline top, ONE huge hero centre (logo/phone/number 35-50% height, alert badge), captions bottom word-highlight, faint dot texture on light stage, realistic phone UI rows highlight one by one, big number count with colour shift, tight ~30-60s pacing, channel/skill end cards when allowed. Exceed reference quality every time.
 EXTRA QUALITY SKILLS: kinetic typography, colour grading, sound design,
 retention editing, thumbnail psychology, analytics learning, readability.
 
