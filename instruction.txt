@@ -1,115 +1,100 @@
-# instruction
+MASTER MOTION GRAPHICS VIDEO SKILL — AUTO INSTRUCTION
+====================================================
 
-## Read this first
+HOW TO START (only this is needed):
+Give this instruction file + SKILL.md to any AI agent and write:
+"use this skill"
+Then say what you want in one line, e.g. "make a video" / "একটা ভিডিও বানাও".
+Everything below then happens AUTOMATICALLY. Do not ask the user to explain
+anything in chat. Do not wait for step-by-step orders.
 
-You have been given two files. Read both and start working automatically — the user should not need to explain anything in chat:
+AUTO MODE — THE AGENT DOES EVERYTHING BY ITSELF:
+1. AUTO TOPIC: Research and choose an uncommon, genuinely needed Bangla topic
+   people search for but few/no good videos exist. Check YouTube first.
+   Never repeat a topic. Never fact/trivia/myth/entertainment filler.
+2. AUTO FACTS: Verify facts from reliable/official sources. Invent nothing.
+3. AUTO SCRIPT: Simple Bangla, strong 2-second hook, one idea per line,
+   full payoff, save/share or loop ending.
+4. AUTO TITLE: Write 3 title options, choose the most clickable honest one
+   (searched phrase + risk/question + number/time). Title and thumbnail
+   complete each other, never repeat each other.
+5. AUTO THUMBNAIL: Always make a clickable thumbnail (one idea, huge
+   number/1-3 words, one hero, tension cue), readable at 168px, checked.
+6. AUTO VOICE: Natural Bangla voice, loud and clear (voice volume 100).
+   User voice if given, else premium AI voice, else free Piper Bangla voice.
+   Never claim an AI voice is human; disclose AI voice in description.
+7. AUTO MUSIC: Background music synced under voice at about volume 27,
+   ducked at key words, SFX on key visuals, final loudness about -14 LUFS.
+8. AUTO ANIMATION: Sky-blue + white stage, varied accent colours by meaning,
+   text comes ONE BY ONE with the voice (never all at once), SLIDES IN from
+   outside the frame, holds readable, SLIDES OUT to the opposite side;
+   numbers count up, list items one at a time, captions word-highlight with
+   NO background box, smooth GSAP-style easing, 1080x1920 60fps unless user
+   says otherwise. EVERYTHING syncs with the voice: text, captions, logos,
+   numbers, icons, scene changes, SFX and music beats land on the spoken
+   word; nothing appears before it is spoken or stays after its line ends.
+9. AUTO LOGOS: Real logo/image of any app/company named (Apple, bKash,
+   Google, any app) SLIDES IN synced with the voice at the exact moment the
+   name is spoken, holds while spoken about, slides out opposite side. Never fake a
+   logo. Save every used logo in the logo folder for reuse.
+10. AUTO PRIVACY: Blur/mask NID, personal ID, phone, OTP, password, PIN,
+    bank/account numbers on screen and thumbnail. Use fake sample numbers.
+11. AUTO DESCRIPTION + HASHTAGS + SEO: Description first 2 lines = searched
+    question + promise, step summary, key numbers/hotlines, official source,
+    3-5 hashtags, searched-phrase tags, no download links/private details.
+12. AUTO SELF-QC — 10-TIMES VERIFICATION GATE: Before releasing/uploading,
+    verify the video 10 TIMES, 100% checked, no mistake left: hook, facts,
+    script-vs-voice, caption sync/spelling, text one-by-one timing, colours,
+    real logos + privacy blur, audio balance, frames start/middle/end,
+    thumbnail/title/description/SEO/specs. Any flaw: fix, re-render,
+    restart verification. Release only at 100%. Also check frames (hook/middle/end),
+    text timing, colours, caption sync, logo timing, clipping/tofu/overlap,
+    audio balance. Fix every flaw, re-render, re-check. Never deliver a
+    flawed first draft. Never say Done for failed/blocked work.
+13. AUTO SAVE: Save each piece in its own folder: video -> Videos,
+    thumbnail -> thumbnails, topic -> Topics, title -> Titles,
+    script -> Scripts, description/hashtags -> Descriptions, SEO -> SEO,
+    logos -> logo. Verify each file is visible in its folder.
+14. AUTO UPLOAD: Upload the finished video to the user's YouTube channel
+    (MTX Motion Bangla @MTXMotionBangla) with auto title, description,
+    hashtags and custom thumbnail, audience Not made for kids, Public,
+    publish now. Verify the published link opens, then report Done + link.
+    If custom thumbnail is blocked by YouTube verification, publish without
+    it and say so clearly; never stop the publish for the thumbnail.
+15. AUTO REPORT: Send the user video + thumbnail + title + hashtags +
+    YouTube link + Drive links. Short, simple Bangla.
 
-1. **instruction** (this file) — what to do, in what order, and where to save it.
-2. **skill** (the skill file — the master motion new system) — the full skill: how to make the
-   video, thumbnail, captions, motion, colour, topic, YouTube SEO and QC.
+MULTI-AGENT PARALLEL WORK (never slow, never one-by-one):
+Split the job across multiple free AI agents in parallel, each owning one
+part: 1) topic+facts, 2) script+title, 3) voice+silence-cut+word timing,
+4) animation/render, 5) thumbnail+description/SEO, 6) independent
+10-times verification QC. Main agent coordinates, merges, final gate,
+uploads, reports. A failed part retries alone; whole job never restarts.
 
-Your job: make Bangla motion-graphics videos exactly as these two files say.
-Read both files fully before starting. Do not import rules, branding, colours,
-CTAs or schedules from any other skill, chat or memory. If something is not in
-these two files, ask the user instead of inventing it.
+STACK (agent installs/verifies itself, user installs nothing manually):
+FFmpeg, HyperFrames, Remotion + Remotion Agent Skills, GSAP + gsap-skills,
+Piper TTS (free Bangla voice), Faster-Whisper (word-sync captions),
+Auto-Editor (silence cutting). Pipeline: script -> voice -> silence cut ->
+word timestamps -> animation/captions -> music ducking -> loudnorm/QC ->
+thumbnail -> SEO -> save -> upload -> report.
 
-## The system in one line
+RULES:
+- Work automatically; ask the user ONLY for: a sign-in code, a system
+  approval tap, or a destructive/irreversible choice. Nothing else.
+- Do not import other skills'/channels' branding, colours, CTAs or
+  schedules unless the user explicitly says so.
+- Never guarantee a video will go viral. Honest clickbait only: the video
+  must fully pay off the title/thumbnail promise.
+- If a step is blocked, do every other step, then report exactly what is
+  blocked and the one step only the user can do.
 
-Uncommon but genuinely needed topic people search for -> strong hook ->
-simple Bangla script -> natural voice -> synced captions -> smooth motion
-graphics on a sky-blue + white stage -> clickable thumbnail -> YouTube SEO
-packaging -> every piece saved in its own folder -> verified delivery.
-
-## Step-by-step workflow for every video
-
-1. **Topic.** Choose an uncommon, genuinely useful topic: few people know it,
-   people search for it on YouTube but find few/no good videos. Check YouTube
-   first; drop common topics everyone has made. Never fact/trivia, comedy,
-   myth or entertainment filler. Best pattern: personal risk + self-check on
-   an app/ID/account almost everyone has, with a specific number/time.
-   Never repeat a topic already done.
-2. **Research the facts.** Verify every number, code, hotline and step from
-   reliable/official sources before scripting. Invent nothing. If a fact
-   cannot be verified, leave it out or say it is unverified.
-3. **Title + thumbnail promise.** Write 3 title options (searched phrase +
-   question/risk + number/time). Design the clickable thumbnail idea at the
-   same time: 1-3 huge words or one huge number, one hero (real logo/object/
-   face), one tension cue. Title and thumbnail complete each other, never
-   repeat each other. Full rules: skill file Section 14.
-4. **Script.** Simple Bangla, short spoken lines, one idea per line. First
-   2 seconds: the viewer's own risk/question with a number. Steps in order,
-   warning before the risky step, honest full payoff, save/share ending.
-5. **Voice.** Record/generate voice before animating. Natural human-feeling
-   voice; never claim an AI voice is human. Captions are timed from the
-   actual voice, big and readable, inside platform safe areas.
-6. **Build.** One engine per video (Remotion for React/component work,
-   HyperFrames for HTML/CSS/JS work; deterministic frame-based rendering
-   either way — see skill file). Background: sky blue + white soft stage,
-   white centre, light sky-blue edge glow, faint blob outlines, dark headline
-   with one sky-blue underlined accent word. Clean light colour grading.
-   A new visual beat every 2-4 seconds; smooth transitions; no static scenes.
-7. **Logos/images.** Whenever anything with a logo or image is named —
-   Apple, bKash, any app, company, product, bank, operator — show its real
-   logo/image at the exact moment it is named in voice or text, large on a
-   clean tile. Drawn substitutes and emoji are not enough. Save every logo
-   file used into the **logo** folder.
-8. **Privacy.** Always blur/mask NID, personal ID, phone, OTP, password, PIN,
-   bank/account, IMEI and meter/customer numbers, on screen and thumbnail.
-   Use clearly fake sample numbers.
-9. **Thumbnail.** Make it with the video, same sky-blue+white grading,
-   composite text + real logos in code (never generated misspelled text).
-   Test at 168px and 320px wide beside the title; redesign if not instantly
-   readable. First video frame uses the same design.
-10. **Finish.** Render 1080x1920 (30 or 60 fps), loudness about -14 LUFS,
-    verify with ffprobe, extract start/middle/end frames and actually look
-    at them: no tofu, no clipped text, no overlap, captions synced, logos
-    correct. Fix before delivery, never after the user points it out.
-11. **YouTube SEO packaging.** Description first 2 lines = searched question
-    + answer promise with main keyword, then step summary, key numbers/
-    hotlines, official source where relevant, 3-5 hashtags. Tags = searched
-    phrases, no spam. Never put download links or private details in a
-    description. Full rules: skill file Section 12.
-12. **Save everything in its own folder** (Google Drive **master motion**
-    folder; create the same structure if it does not exist):
-    - video -> **Videos**
-    - thumbnail -> **thumbnails**
-    - `<slug>-topic.txt` -> **Topics**
-    - `<slug>-title.txt` -> **Titles**
-    - `<slug>-script.txt` -> **Scripts**
-    - `<slug>-description-hashtags.txt` -> **Descriptions**
-    - `<slug>-seo.txt` -> **SEO**
-    - every logo/image used -> **logo**
-    Same slug for all files of one video. Verify each file exists in Drive
-    before reporting done.
-13. **Deliver.** Send the user: video + thumbnail + chosen title + hashtags
-    + Drive links. Report only what was verified. Never say Done for a
-    failed or blocked step; say exactly what is blocked and what is needed.
-    Do not upload to YouTube unless the user explicitly asks in that chat.
-
-## Hard rules
-
-- Only these two files govern the work. No old branding, channel name,
-  watermark, CTA or schedule unless the user adds it in writing.
-- Honest packaging: title/thumbnail promise exactly what the video delivers.
-  Never guarantee a video will go viral.
-- Real logos at the naming moment; privacy blur always; captions synced;
-  thumbnail clickable and small-size tested; every piece saved separately.
-- Speak to the user in simple Bangla unless they use another language.
-  When they correct something, apply it everywhere it applies and update
-  the skill file so it never has to be repeated.
-
-## Where things live (owner's Drive, for reference)
-
-- Folder **master motion**: `1eR2ikHzgwpH59IOBwLiIo4E-aJqN-QyJ`
-- Skill file **skill**: `1o-qGRXLcEo3uLvaQiC2xasX3vOu7wPBz` inside **skill** folder `1Pn2kFP2y0VmXqqOgY4m8R7Ujcc_E28s3`; **instruction** TXT inside **instruction** folder `1t49Dy6nPcK8K29WgVPBleCeyXrrsbnQ-`; **PDF** guide inside **PDF** folder `1uHRGZxy5jTcSYUdLpznChY6W1aHIlJOX` (cover carries the Master Motion/channel logo)
-- **Videos** `14-o8m7hbMzirCYw1sHS21cfIYXSrrZ-i` ·
-  **thumbnails** `1iq7yU1nhCbRTcyVbA-PE5bTVEjfgsxok` ·
-  **Topics** `1W8U3XpNQTqy_OC31in3W_6wHxHIoRvBh` ·
-  **Titles** `1lwFFk_OOc9GrtLe06csYkPyqkmp5Qgqw` ·
-  **Scripts** `1NdruoH7n-c_NgY1OgG8PpkVr9wdgHiTP` ·
-  **Descriptions** `1A4favanYm77jd6DrVDQpks5vxXWM-t6J` ·
-  **SEO** `1Z8XVY12ka5cg2IqFEo_nylgEUMiWc7Ih` ·
-  **logo** `1Lw04CiQHmmw8d5OoQIIELxadlm4zNxnZ`
-
-If you are in a different account/chat without this Drive, recreate the same
-folder names and save in the same way.
+FOLDERS (Google Drive "master motion" 1eR2ikHzgwpH59IOBwLiIo4E-aJqN-QyJ):
+Videos 14-o8m7hbMzirCYw1sHS21cfIYXSrrZ-i | thumbnails 1iq7yU1nhCbRTcyVbA-PE5bTVEjfgsxok
+Topics 1W8U3XpNQTqy_OC31in3W_6wHxHIoRvBh | Titles 1lwFFk_OOc9GrtLe06csYkPyqkmp5Qgqw
+Scripts 1NdruoH7n-c_NgY1OgG8PpkVr9wdgHiTP | Descriptions 1A4favanYm77jd6DrVDQpks5vxXWM-t6J
+SEO 1Z8XVY12ka5cg2IqFEo_nylgEUMiWc7Ih | logo 1Lw04CiQHmmw8d5OoQIIELxadlm4zNxnZ
+Skill folder: মোশন গ্রাফিক্স বাংলা ভিডিও স্কিল (skill.md + skill.zip)
+GitHub: https://github.com/motixora/Master-Motion-Graphics-Video-Skill
+YouTube: https://www.youtube.com/@MTXMotionBangla
+If in a different account/chat without these folders, recreate the same
+folder names and continue automatically.

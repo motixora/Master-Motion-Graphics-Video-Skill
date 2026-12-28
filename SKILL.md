@@ -1,12 +1,12 @@
 ---
 name: master-motion-graphics-video-skill
-description: Master Motion Graphics Video Skill v2.0.0 — Bangla motion-graphics videos with Muse AI. Free pro stack (FFmpeg, HyperFrames, Remotion, GSAP, Piper Bangla voice, Faster-Whisper word-sync, Auto-Editor). Uncommon needed topics, sky-blue+white stage with varied colours, text one-by-one, voice 100/music 27, real logo at naming, clickable thumbnail, YouTube SEO, self-QC, separate-folder saving.
+description: Master Motion Graphics Video Skill v2.3.0 — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill', multi-agent parallel work. Text/logo slide in-out synced with voice, auto title/description/thumbnail/SEO/upload, 10-times verification gate.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 2.0.0
+version: 2.3.0
 created: 2026-12-28
 ---
 
@@ -986,3 +986,24 @@ The full free stack is installed and verified in this system (34 skills): FFmpeg
 - Numbered list videos: progress dots + section micro-labels so viewers always know where they are.
 - Real logos on clean tiles at the naming moment; one contrasting scene for colour variety.
 - Resource funnel CTA: full list/link in pinned comment/description, subscribe end card.
+
+## 22. 10-times verification gate before release (user, 2026-12-28)
+
+Before releasing/uploading any video, verify it **10 times** — 100% checked, no mistake left — only then release. The 10 passes: 1) hook first 2s, 2) facts/numbers/hotlines correct, 3) script vs voice match, 4) caption sync + spelling, 5) text one-by-one timing, 6) colours/contrast/readability, 7) real logos at naming moment + privacy blur, 8) audio voice 100/music ~27/loudness/no clipping, 9) frames start/middle/end/scene changes (clipping/tofu/overlap/black frames), 10) thumbnail/title/description/hashtags/SEO + specs (resolution/fps/duration). Any flaw in any pass: fix, re-render, restart verification. Release only at 100%.
+
+## 23. Slide in/out + full voice sync rule (user, 2026-12-28)
+
+- Text slides in from **outside the frame** (left or right edge), settles readable, then slides out to the **opposite side** — smooth 60fps, never pop/fade-only, never appear all at once. Headline words, list items, numbers, cards and logos all follow slide-in → hold → slide-out opposite.
+- Logo appears **synced with the voice**: the exact moment the app/company name is spoken, its real logo slides in; holds while spoken about (~2s minimum), slides out opposite side when the topic moves on.
+- **Everything syncs with the voice**: text, captions, logos, numbers, icons, scene changes, SFX and music beats all land on the spoken word (Faster-Whisper word timestamps mapped to script). Nothing appears before it is spoken, nothing stays after its line ends.
+
+## 24. Multi-agent parallel work rule (user, 2026-12-28)
+
+Work must not be slow. Split every video job across multiple free AI agents working **in parallel**, each owning one part:
+- Agent 1 — Topic + facts + competition check
+- Agent 2 — Script + title options
+- Agent 3 — Voice + Auto-Editor + Faster-Whisper word timing
+- Agent 4 — Animation/render (slide in/out, voice-synced)
+- Agent 5 — Thumbnail + description/hashtags/SEO
+- Agent 6 — 10-times verification QC (independent checker, not the maker)
+Main agent coordinates, merges, does final 10-times gate, uploads and reports. Independent parts run at the same time, never one-by-one waiting. If a part fails, only that agent retries — the whole job never restarts.
