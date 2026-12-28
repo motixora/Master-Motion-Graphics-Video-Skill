@@ -1,12 +1,12 @@
 ---
 name: master-motion-graphics-video-skill
-description: Master Motion Graphics Video Skill — Bangla motion-graphics videos. Uncommon needed topics, sky-blue+white stage with varied accent colours, text one-by-one with voice, no caption background, powerful voice (100) over synced background music (~27), real logo at naming moment, clickable thumbnail, YouTube SEO, self-QC before delivery, separate-folder saving.
+description: Master Motion Graphics Video Skill v2.0.0 — Bangla motion-graphics videos with Muse AI. Free pro stack (FFmpeg, HyperFrames, Remotion, GSAP, Piper Bangla voice, Faster-Whisper word-sync, Auto-Editor). Uncommon needed topics, sky-blue+white stage with varied colours, text one-by-one, voice 100/music 27, real logo at naming, clickable thumbnail, YouTube SEO, self-QC, separate-folder saving.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 1.8.0
+version: 2.0.0
 created: 2026-12-28
 ---
 
@@ -959,3 +959,30 @@ Voice is the hero and must be loud, clear and powerful. Background music is sync
 Text must NOT appear all at once. Words/lines come in **one by one**, timed with the voice — like beautiful YouTube motion-graphics videos: each word or short phrase animates in (rise/slide/pop with easing, highlight sweep on the key word), settles, then the next comes; numbers count up; list items appear one at a time, never a full block dumped on screen. Headline builds word by word in the hook. Captions highlight word by word with the voice.
 
 **Self-QC before showing (mandatory):** before delivering any video, watch/check it yourself first — extract frames at start/hook/middle/end and scene changes, check text animation timing, colour variety, caption sync, logo timing, clipping/tofu/overlap, audio voice-vs-music balance (100 vs ~27) and loudness. Fix every flaw found, re-render, re-check. Only then show/upload the video to the user. Never deliver a first draft with known flaws.
+
+## 21. Free pro stack upgrade v2.0.0 (user, 2026-12-28 — TechWithTK 8 repos, Muse-first)
+
+The full free stack is installed and verified in this system (34 skills): FFmpeg, HyperFrames, Remotion + Remotion Agent Skills, **GSAP + gsap-skills**, **Piper TTS**, **Faster-Whisper**, **Auto-Editor**. The user never installs anything manually — Muse installs, verifies and runs the whole stack itself.
+
+**New production pipeline order:** script → voice → Auto-Editor tighten → Faster-Whisper word timestamps → animation/captions locked to voice → music ducking (voice 100 / music ~27) → FFmpeg loudnorm/QC → thumbnail → SEO → separate-folder save → self-QC.
+
+### GSAP motion physics
+- HTML/HyperFrames videos use one paused GSAP master timeline, seeked per frame for deterministic 60fps; labels at voice-line timestamps.
+- Headline/list text one-by-one: SplitText **words** (never Bangla characters — conjuncts break), mask reveal, stagger 0.06–0.12s, power3.out; key word back.out pop + underline sweep.
+- Standard eases: in = power3.out, out = power2.in, pop = back.out(1.7), logo = power4.out 0.75s in / hold ~2s / exit opposite side.
+- Count-up numbers, DrawSVG check/arrow/underline; animate transforms + autoAlpha only. GSAP is 100% free including all plugins; per-project `npm install gsap`.
+
+### Auto-Editor silence cutting
+- After voice recording/generation: auto-editor tighten with margin ~0.2s, threshold ~0.04; protect intentional pauses (hook beat, payoff silence). Never auto-edit the final music mix. QC duration change and soft word endings.
+
+### Faster-Whisper true word-sync
+- After voice is final (and tightened): faster-whisper (small model, int8, language bn, word_timestamps) in the system venv; captions and text animation timed from word timestamps **mapped onto the known script words** — never trust Bangla transcript text alone. Keep av==14.2.0 pin. This replaces proportional caption timing.
+
+### Piper free Bangla voice
+- Free/offline voice route: Piper `bn_BD-google-medium` (16 speakers, CC BY-SA 4.0 — credit the voice in description), per-line WAVs, disclose AI voice, never claim human. Voice order: user's own voice > premium natural voice (e.g. Cartesia) > Piper free/offline. Piper engine is GPL-3.0: fine for generating audio, do not bundle into closed software.
+
+### Persuasion patterns (from reference video study)
+- Proof cards instead of claims: show ffprobe specs, timing cards, before/after, price-anchor ($0 free vs paid) when honest.
+- Numbered list videos: progress dots + section micro-labels so viewers always know where they are.
+- Real logos on clean tiles at the naming moment; one contrasting scene for colour variety.
+- Resource funnel CTA: full list/link in pinned comment/description, subscribe end card.
