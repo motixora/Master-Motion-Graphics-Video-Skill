@@ -1,12 +1,12 @@
 ---
 name: master-motion-graphics-video-skill
-description: Master Motion Graphics Video Skill — Bangla motion-graphics videos. Uncommon needed topics, sky-blue+white stage with varied accent colours, no caption background, powerful voice (100) over synced background music (~27), hook, synced captions, real logo at naming moment, clickable thumbnail, YouTube SEO, separate-folder saving.
+description: Master Motion Graphics Video Skill — Bangla motion-graphics videos. Uncommon needed topics, sky-blue+white stage with varied accent colours, text one-by-one with voice, no caption background, powerful voice (100) over synced background music (~27), real logo at naming moment, clickable thumbnail, YouTube SEO, self-QC before delivery, separate-folder saving.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 1.7.1
+version: 1.8.0
 created: 2026-12-28
 ---
 
@@ -953,3 +953,9 @@ English name of this skill: **Master Motion Graphics Video Skill** (repo/skill i
 ## 19. Voice + background music power rule (user, 2026-12-28)
 
 Voice is the hero and must be loud, clear and powerful. Background music is synced under the voice, never fighting it: if normal voice volume is **100**, background music volume is about **27** (roughly one quarter), ducked further at important words/numbers and lifted slightly in pauses/hook/ending. Music beat/energy matches the scene (tension, reveal, success), SFX punctuate logo/number/step moments, final loudness about -14 LUFS with voice clearly on top. Make it more powerful: strong hook sound, whoosh/pop on key visuals, riser before reveal, clean silence beat before the payoff number.
+
+## 20. Text animation + self-QC rule (user, 2026-12-28)
+
+Text must NOT appear all at once. Words/lines come in **one by one**, timed with the voice — like beautiful YouTube motion-graphics videos: each word or short phrase animates in (rise/slide/pop with easing, highlight sweep on the key word), settles, then the next comes; numbers count up; list items appear one at a time, never a full block dumped on screen. Headline builds word by word in the hook. Captions highlight word by word with the voice.
+
+**Self-QC before showing (mandatory):** before delivering any video, watch/check it yourself first — extract frames at start/hook/middle/end and scene changes, check text animation timing, colour variety, caption sync, logo timing, clipping/tofu/overlap, audio voice-vs-music balance (100 vs ~27) and loudness. Fix every flaw found, re-render, re-check. Only then show/upload the video to the user. Never deliver a first draft with known flaws.
