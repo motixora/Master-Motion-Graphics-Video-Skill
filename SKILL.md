@@ -1,12 +1,12 @@
 ---
 name: mtx-2-0-updated
-description: MTX 2.0 Updated v3.1.1 — Bangla motion-graphics videos with Muse AI, fully automatic with 'use this skill'. 12 AI agents parallel, final pre-release YouTube duplicate check (already released = never upload), full voice sync, 10-times verification.
+description: MTX 2.0 Updated v3.2.0 — Bangla motion-graphics videos, fully automatic 'use this skill'. 12 agents parallel, app logo far-right in, middle hold 2s, out other side, flash card scales with text, full voice sync, never repeat topic, 10-times verification.
 ---
 
 ---
 name: master-motion-new
 description: Master Motion New — one-file video-making system for this chat/folder only, mixing Remotion skills, HyperFrames, claude-video (watch), FFmpeg, and a thumbnail-generator skill. Use only in this chat and its Drive folder to plan, build, QC, render and package motion-graphics videos with thumbnails.
-version: 3.1.1
+version: 3.2.0
 created: 2026-12-28
 ---
 
@@ -1061,3 +1061,8 @@ Extra quality skills added for more beautiful videos:
 
 ### FINAL PRE-RELEASE YOUTUBE CHECK (explicit, user 2026-12-28)
 Immediately before releasing/uploading, the main AI MUST go to YouTube, open the user's channel MTX Motion Bangla @MTXMotionBangla, and check whether a video on this topic was already released before. If yes — **do not release/upload this video at all**, stop, choose a new topic. Only if no such topic exists on the channel may the video be released. No exceptions, even if the video is fully made and QC-passed.
+
+## 29. App/logo travel + flash-card sizing rule (user, 2026-12-28)
+
+- When an app is named, its logo starts **fully outside/at the far right edge**, comes in gradually (smooth slide, voice-synced to the spoken name), **stands in the middle**, **holds 2 seconds**, then travels to the **other side and fully exits** inside/out of frame. Same travel for text: outside → middle hold → opposite side exit.
+- **Flash card sizing:** if a flash card sits behind/around text, the card size scales with the text — big text = big flash card, small text = small card; card always fits text with comfortable padding, never clips, never dwarfs the text. Card animates with the text as one unit, voice-synced.

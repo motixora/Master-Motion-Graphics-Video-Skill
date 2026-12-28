@@ -36,8 +36,11 @@ AUTO MODE — THE AGENT DOES EVERYTHING BY ITSELF:
    numbers, icons, scene changes, SFX and music beats land on the spoken
    word; nothing appears before it is spoken or stays after its line ends.
 9. AUTO LOGOS: Real logo/image of any app/company named (Apple, bKash,
-   Google, any app) SLIDES IN synced with the voice at the exact moment the
-   name is spoken, holds while spoken about, slides out opposite side. Never fake a
+   Google, any app) starts at the FAR RIGHT outside, comes in gradually
+   synced with the voice at the exact moment the name is spoken, STANDS IN
+   THE MIDDLE, HOLDS 2 SECONDS, then travels to the other side and fully
+   exits. Text travels the same way. FLASH CARD size scales with text:
+   big text = big card, small text = small card, always fits with padding. Never fake a
    logo. Save every used logo in the logo folder for reuse.
 10. AUTO PRIVACY: Blur/mask NID, personal ID, phone, OTP, password, PIN,
     bank/account numbers on screen and thumbnail. Use fake sample numbers.
